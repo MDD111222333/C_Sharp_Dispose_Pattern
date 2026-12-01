@@ -1,4 +1,4 @@
-# C_Sharp_Dispose_Pattern
+<img width="1416" height="1242" alt="изображение" src="https://github.com/user-attachments/assets/147d23b1-c8c7-4e5a-ac81-9b3fe88222a1" /># C_Sharp_Dispose_Pattern
 
 ## C#_Dispose_Pattern
 
@@ -20,5 +20,6 @@
 
 
 ### Результат работы программы:
-<img width="1386" height="342" alt="изображение" src="https://github.com/user-attachments/assets/d17d875f-e14a-494e-8ba2-17be0ccb3426" />
+<img width="1416" height="1242" alt="изображение" src="https://github.com/user-attachments/assets/be0ec343-c283-4f10-b877-41a1058a17bd" />
+
 
