@@ -1,4 +1,4 @@
-<img width="1416" height="1242" alt="изображение" src="https://github.com/user-attachments/assets/147d23b1-c8c7-4e5a-ac81-9b3fe88222a1" /># C_Sharp_Dispose_Pattern
+ C_Sharp_Dispose_Pattern
 
 ## C#_Dispose_Pattern
 
